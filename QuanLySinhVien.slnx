@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="Entity/Entity.csproj" />
+  <Project Path="WinFormsApp1/UI.csproj" Id="0efeadd7-d3c6-434c-8fd5-d42dd662b11c" />
+</Solution>
